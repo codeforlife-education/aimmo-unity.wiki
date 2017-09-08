@@ -6,7 +6,15 @@ One of the most important ideas in the game is the isometric view. We wanted to 
 
 There are two files that have a vital role in the implementation of the isometric view: 
 * `Constants.cs`, which holds the variables `IsometricShiftX` and `IsometricShiftY`.
-* `IsometricPosition.cs`, which is attached to every game object in the scene and is used to set positions.
+* `IsometricPosition.cs`, which is attached to every game object in the scene and is used to set their positions.
 
+## Constants
 
+Currently, the values are the following:
+
+![values](http://www.sciweavers.org/upload/Tex2Img_1504884260/render.png)
+
+If we take a tile with an isometric view, this is what these values represent:
+
+![](http://i67.tinypic.com/33cqbk2.png)
 
