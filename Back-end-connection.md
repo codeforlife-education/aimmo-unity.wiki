@@ -10,7 +10,7 @@ If you want to test the connection with the back-end, the steps are the followin
 
 ## WorldControls
 
-As explained above, the game object World Controller should have the `WorldControls` component attached to it and there should be the appropriate prefab in the SocketIOController field. 
+As explained above, the game object World Controller should have the `WorldControls` component attached to it and there should be the appropriate prefab in the `SocketIOController` field. 
 
 Regarding the code, we will discuss how it works when it's built to WebGL since locally it works in a simpler way for the sake of testing. The steps are the following:
 
