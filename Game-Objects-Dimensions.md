@@ -9,7 +9,7 @@ Cell length (z):
 
 ## Obstacles
 ### Brachiosaurus
-Import scale factor:30
+Import scale factor: 0.35
 
 Cell width (x): 2
 
