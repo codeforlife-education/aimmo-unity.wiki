@@ -50,6 +50,13 @@ Cell width (x):
 
 Cell length (z):
 
+### Van
+Import scale factor:
+
+Cell width (x): 
+
+Cell length (z):
+
 ## Pickups
 ### Health
 Import scale factor: 1
