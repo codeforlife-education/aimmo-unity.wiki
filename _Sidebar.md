@@ -2,6 +2,7 @@
 * [Use the level builder](Level-builder)
 * [Connect to the back-end](Back-end-connection)
 * [Run tests](Tests)
+* [Naming Conventions](Game-Art-Assets-Naming-Conventions)
 
 
 **Important ideas**
