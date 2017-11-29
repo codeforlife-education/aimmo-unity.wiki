@@ -4,6 +4,7 @@
 * [Run tests](Tests)
 * [Naming Conventions](Game-Art-Assets-Naming-Conventions)
 * [Game Object Dimensions](Game-Objects-Dimensions)
+* [Blender To Unity Prefab Pipeline](Blender-To-Unity-Prefab-Pipeline)
 
 
 **Important ideas**
