@@ -16,11 +16,11 @@ Cell width (x): 2
 Cell length (z): 5
 
 ### Triceratops
-Import scale factor:
+Import scale factor: 0.15
 
-Cell width (x):
+Cell width (x): 1
 
-Cell length (z):
+Cell length (z): 3
 
 ### Tree 1
 Import scale factor:
