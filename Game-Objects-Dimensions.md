@@ -11,9 +11,9 @@ Cell length (z):
 ### Brachiosaurus
 Import scale factor: 0.35
 
-Cell width (x): 2
+Cell width (x): 3
 
-Cell length (z): 5
+Cell length (z): 6
 
 ### Triceratops
 Import scale factor: 0.15
