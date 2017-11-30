@@ -1,11 +1,11 @@
 # Current Game Objects
 ## Characters
 ### Dee
-Import scale factor:
+Import scale factor: 1
 
-Cell width (x):
+Cell width (x): 1
 
-Cell length (z):
+Cell length (z): 1
 
 ## Obstacles
 ### Brachiosaurus
@@ -51,11 +51,11 @@ Cell width (x):
 Cell length (z):
 
 ### Van
-Import scale factor:
+Import scale factor: 2.5
 
-Cell width (x): 
+Cell width (x): 2
 
-Cell length (z):
+Cell length (z): 3
 
 ## Pickups
 ### Health
