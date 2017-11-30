@@ -18,7 +18,8 @@ On the project's _Assets > Prefabs > <Type>_.
 ![](https://image.ibb.co/frrBXw/Screen_Shot_2017_11_29_at_16_20_27_2.png)
 
 ### 5. Drag & Drop model (.fbx) into new prefab
-Self-explanatory
+Self-explanatory ;)
 
 ### 6. Reset prefab transforms
 
+![](https://image.ibb.co/nL0Gzb/Screen_Shot_2017_11_29_at_16_21_39.png)
