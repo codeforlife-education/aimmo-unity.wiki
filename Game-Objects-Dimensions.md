@@ -64,3 +64,10 @@ Import scale factor: 1
 Cell width (x): 1
 
 Cell length (z): 1
+
+### Damage
+Import scale factor: 1
+
+Cell width (x): 1
+
+Cell length (z): 1
