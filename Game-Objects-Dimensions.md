@@ -71,3 +71,10 @@ Import scale factor: 0.1
 Cell width (x): 1
 
 Cell length (z): 1
+
+### Invincibility
+Import scale factor: 0.25
+
+Cell width (x): 1
+
+Cell length (z): 1
