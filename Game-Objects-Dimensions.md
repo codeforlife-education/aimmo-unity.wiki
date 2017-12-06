@@ -51,7 +51,7 @@ Cell width (x):
 Cell length (z):
 
 ### Van
-Import scale factor: 2.5
+Import scale factor: 2.7
 
 Cell width (x): 2
 
