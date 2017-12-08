@@ -13,7 +13,7 @@ With the Unity Project open, go to the folder **Assets -> Resources -> Models** 
 ![](https://image.ibb.co/h7eLQG/Screen_Shot_2017_11_29_at_16_16_13_2.png)
 
 ### 3. Import the model on the import menu
-With the new model selected, untick the **Use File Scale** and **Import Materials** , and use the **Scale Factor** to adjust the size that the model should have in Unity (check the [Game Objects Dimensions](Game_Objects_Dimensions) page for the appropriate scale factor).
+With the new model selected, untick the **Use File Scale** and **Import Materials** , and use the **Scale Factor** to adjust the size that the model should have in Unity (check the [Game Object Dimensions](Game-Objects-Dimensions) page for the appropriate scale factor).
 
 ![](https://image.ibb.co/gsbshw/Screen_Shot_2017_12_08_at_16_27_14.png) ![](https://image.ibb.co/bLzZvG/Screen_Shot_2017_12_08_at_16_27_23.png)
 
