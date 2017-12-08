@@ -6,6 +6,7 @@
 * [Game Object Dimensions](Game-Objects-Dimensions)
 * [Preparing Blender Models For Unity](Preparing-Blender-Models-For-Unity)
 * [Blender To Unity Prefab Pipeline](Blender-To-Unity-Prefab-Pipeline)
+* [Assigning Materials to Prefabs](Assigning-Materials-to-Prefabs)
 
 
 **Important ideas**
