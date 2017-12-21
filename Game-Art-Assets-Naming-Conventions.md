@@ -32,7 +32,7 @@
 
 ## Players
 
-`player_<skinName>`
+`player_<skinName>`.prefab
 
 ## Models
 
