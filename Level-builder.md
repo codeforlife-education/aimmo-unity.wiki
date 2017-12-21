@@ -12,9 +12,9 @@ At this stage you can select a Level to work on from the drop down menu and this
 
 Then you have the options to change the terrain size, create a new level, view pickups or view obstacles.
 
-To insert an obstacle or pickup, press the button and double click on the desired game object.
+**To insert an obstacle or pickup,** press the button and double click on the desired game object.
 
-**To shift elements correctly across the grid: ** Hold the CTRL button (or equivalent) and drag one of the three xyz arrows on the game object. 
+**To shift elements correctly across the grid:** Hold the CTRL button (or equivalent) and drag one of the three xyz arrows on the game object. 
 
 ## Inner workings
 TODO.
