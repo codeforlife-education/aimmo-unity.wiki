@@ -32,7 +32,7 @@
 
 ## Players
 
-To be defined
+`player_<skinName>`
 
 ## Models
 
