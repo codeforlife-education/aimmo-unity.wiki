@@ -1,3 +1,5 @@
+_Last Update: 21/12/2017_
+
 # Grounding pivot point
 By default, Blender creates the pivot point for models at the estimated center of the geometry, as seen below:
 ![](https://preview.ibb.co/cph7hw/pivot.png)
