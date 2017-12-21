@@ -7,5 +7,5 @@ We tend to split tests by file, not by category. Our main testing framework is *
 
 [Nunit documentation can be found here.](https://github.com/nunit/docs/wiki/NUnit-Documentation)
 
-We place our tests in a namespace `AIMMOUnityTest`. We have a `[TestFixture]` class and each method are individual tests decorated by `[Test]`. 
+We place our tests in a namespace `AIMMOUnityTest`. We have a internal `[TestFixture]` class and each method are individual tests decorated by `[Test]`. 
 
