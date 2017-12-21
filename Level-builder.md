@@ -6,7 +6,7 @@ As a level designer you should be interacting only with the Level Builder within
 
 **To open the Level Builder:** open the Unity application -> Hover over the Level Builder tab in the navigation menu and press "Open". This will open the Level Builder tab either in a window or somewhere embedded within the editor. Feel free to position this anywhere by dragging the "Level Builder" tab above the window.
 
-![Level Builder screenshot](https://cdn.pbrd.co/images/GZe76rP.png)
+![Level Builder screenshot](https://cdn.pbrd.co/images/GZe92IN.png)
 
 At this stage you can select a Level to work on from the drop down menu and this will load the scene automatically.
 
