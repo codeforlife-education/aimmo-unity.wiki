@@ -1,3 +1,5 @@
+_Last Update: 21/12/2017_
+
 ![](http://i.imgur.com/SGdTnsd.png)
 
 _For a general description of the game, instructions on how to setup the repository and a general overview of the file structure, please refer to the README._
