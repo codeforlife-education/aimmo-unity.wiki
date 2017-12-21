@@ -1,7 +1,7 @@
-**How to**
-* [Use the level builder](Level-builder)
-* [Connect to the back-end](Back-end-connection)
-* [Run tests](Tests)
+**Unity Front End**
+* [Level Builder](Level-builder)
+* [Back End Connection](Back-end-connection)
+* [Tests](Tests)
 * [Naming Conventions](Game-Art-Assets-Naming-Conventions)
 * [Game Object Dimensions](Game-Objects-Dimensions)
 * [Preparing Blender Models For Unity](Preparing-Blender-Models-For-Unity)
