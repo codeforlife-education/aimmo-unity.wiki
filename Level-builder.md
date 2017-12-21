@@ -17,4 +17,5 @@ Then you have the options to change the terrain size, create a new level, view p
 **To shift elements correctly across the grid:** Hold the CTRL button (or equivalent) and drag one of the three xyz arrows on the game object. 
 
 ## Inner workings
-TODO.
+
+The editor code is **not** combined with the game code. They are in two different namespaces. You can find the source code in the `Assembly-CSharp-Editor` project at path `Editor/LevelBuilder`. 
