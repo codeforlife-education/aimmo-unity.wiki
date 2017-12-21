@@ -19,7 +19,7 @@ Throughout the code base, the following terms are often used:
 
 # To contributors
 
-Do you want to help us develop this repository? We suggest checking our issues page to see what things need to be worked on. We recommend connecting this repo to ZenHub and using the milestone filter to check what the newest issues that are being worked on are. 
+Do you want to help us develop this repository? We suggest checking our issues page to see what things need to be worked on. We recommend connecting this repo to ZenHub. Use the milestone filter to check what the newest sprint of the repository is and all the issues that are being worked on are there.
 
 Feel free to contact one of the write access contributors as we will be all very happy to help.
 
