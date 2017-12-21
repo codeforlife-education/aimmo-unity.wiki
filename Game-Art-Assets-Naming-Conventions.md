@@ -14,7 +14,7 @@
 
 ### Texture
 
-`pickup_<era>_<type>.[png|jpg]`
+`pickup_<type>.[png|jpg]`
 
 ## Obstacles
 
