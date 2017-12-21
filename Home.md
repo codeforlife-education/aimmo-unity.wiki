@@ -9,7 +9,7 @@ This wiki holds information about the general ideas behind this project, which a
 # Terminology
 
 Throughout the code base, the following terms are often used:
-* **Map feature**: Any static object in the map. For now we have obstacles, health points, score points and pickups. They can only be created or deleted. 
+* **Map feature**: For now we have obstacles, health points, score points and pickups. They can only be created or deleted. 
 * **Player / avatar**: The only objects that move, representing each user. They can also be updated.
 * **Controller**: A script that is attached to a game object to make it move.
 * **Manager**: A manager is responsible to interact with the scene by instantiating and removing game objects.
