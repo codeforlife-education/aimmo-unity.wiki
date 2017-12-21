@@ -1,1 +1,11 @@
-Tests
+_Last Update: 21/12/2017_
+
+# Tests
+Tests are found in the `Assembly-CSharp-Editor` project and are not included with the game build. The path is `Editor/Tests`. 
+
+We tend to split tests by file, not by category. Our main testing framework is **_Nunit_**. Our general idea is that we want to only test the public API and only worry about the correct results returned from inner logic.
+
+[Nunit documentation can be found here.](https://github.com/nunit/docs/wiki/NUnit-Documentation)
+
+We place our tests in a namespace `AIMMOUnityTest`. We have a `[TestFixture]` class and each method are individual tests decorated by `[Test]`. 
+
