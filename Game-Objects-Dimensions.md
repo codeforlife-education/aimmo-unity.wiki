@@ -43,12 +43,12 @@ Cell width (x):
 
 Cell length (z):
 
-### Buildings
-Import scale factor:
+### Building 03
+Import scale factor: 0.5
 
-Cell width (x):
+Cell width (x): 2
 
-Cell length (z):
+Cell length (z): 2
 
 ### Van
 Import scale factor: 2.7
