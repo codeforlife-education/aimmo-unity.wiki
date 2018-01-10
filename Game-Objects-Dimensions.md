@@ -11,7 +11,7 @@ Cell length (z): 1
 ### Brachiosaurus
 Import scale factor: 0.35
 
-Cell width (x): 3
+Cell width (x): 2
 
 Cell length (z): 6
 
