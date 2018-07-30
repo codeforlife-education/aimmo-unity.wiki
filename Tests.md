@@ -11,3 +11,8 @@ We tend to split tests by file, not by category. Our main testing framework is *
 
 We place our tests in a namespace `AIMMOUnityTest`. We have a internal `[TestFixture]` class and each method are individual tests decorated by `[Test]`. 
 
+## Running tests
+
+* `Window` -> `Test Runner` 
+* A window/tab opens with Playmode and Editmode tests, you can run all of them from here
+
